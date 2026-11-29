@@ -15,7 +15,7 @@ int solve(TreeNode* root, int mx)
 {
     if(root==NULL)return 0 ;
     int count = 0 ;
-    if(mx <= root->val)count=1;
+    if(mx <= root->val)count++;
     mx = max(mx,root->val);
     return count+solve(root->left,mx)+solve(root->right,mx);
 }
