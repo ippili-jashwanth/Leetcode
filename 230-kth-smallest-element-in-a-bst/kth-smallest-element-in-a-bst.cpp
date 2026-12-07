@@ -14,7 +14,7 @@ public:
     void solve(TreeNode* root, vector<int>&arr , int k)
     {   
         if(root==NULL)return ;
-        // if(c==k)return root->val;
+      
         if(arr.size()==k)return ;
         solve(root->left,arr,k);
         if(root!=NULL)
